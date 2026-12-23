@@ -2,12 +2,12 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://isinp.github.io/isinp-5/</loc>
-		<lastmod>2026-12-22T08:24:51+00:00</lastmod>
+		<lastmod>2026-12-22T17:52:39+00:00</lastmod>
 		<image:image>
 			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px-1.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Bicentennial-logo-800px.png</image:loc>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Volta200-150H.png</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Como-Prepares-to-mark-Voltas-Bicentenary-inItaly-1000px.jpg</image:loc>
@@ -29,8 +29,84 @@
 		</image:image>
 	</url>
 	<url>
+		<loc>https://isinp.github.io/isinp-5/school-director/</loc>
+		<lastmod>2026-12-22T08:20:58+00:00</lastmod>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px-1.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Regione-Lombardia-80H.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/frontiers_in_NP_logo_500px-1.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Fondazione_Alssandro_Volta_long_logo_500px-1.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/09/Plamen_v2.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://isinp.github.io/isinp-5/related-info-readings/</loc>
+		<lastmod>2026-12-22T08:22:09+00:00</lastmod>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Regione-Lombardia-80H.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/frontiers_in_NP_logo_500px.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Fondazione_Alssandro_Volta_long_logo_500px.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/frontiers_x_logo_500px.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://isinp.github.io/isinp-5/contact-us/</loc>
+		<lastmod>2026-12-22T08:22:34+00:00</lastmod>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px-1.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Regione-Lombardia-80H.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/frontiers_in_NP_logo_500px-1.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Fondazione_Alssandro_Volta_long_logo_500px-1.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://isinp.github.io/isinp-5/venue-accommodation/</loc>
+		<lastmod>2026-12-22T18:28:56+00:00</lastmod>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px-1.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Regione-Lombardia-80H.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/frontiers_in_NP_logo_500px-1.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Fondazione_Alssandro_Volta_long_logo_500px-1.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Sala-Bianca1.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Sala-Bianca2-1.png</image:loc>
+		</image:image>
+	</url>
+	<url>
 		<loc>https://isinp.github.io/isinp-5/speaker/</loc>
-		<lastmod>2026-12-22T07:41:26+00:00</lastmod>
+		<lastmod>2026-12-22T18:37:48+00:00</lastmod>
 		<image:image>
 			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px-1.jpg</image:loc>
 		</image:image>
@@ -96,8 +172,8 @@
 		</image:image>
 	</url>
 	<url>
-		<loc>https://isinp.github.io/isinp-5/venue-accommodation/</loc>
-		<lastmod>2026-12-22T08:15:11+00:00</lastmod>
+		<loc>https://isinp.github.io/isinp-5/application-form/</loc>
+		<lastmod>2026-12-23T01:56:07+00:00</lastmod>
 		<image:image>
 			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px-1.jpg</image:loc>
 		</image:image>
@@ -110,54 +186,10 @@
 		<image:image>
 			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Fondazione_Alssandro_Volta_long_logo_500px-1.png</image:loc>
 		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Sala-Bianca1.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Sala-Bianca2-1.png</image:loc>
-		</image:image>
 	</url>
 	<url>
-		<loc>https://isinp.github.io/isinp-5/school-director/</loc>
-		<lastmod>2026-12-22T08:20:58+00:00</lastmod>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px-1.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Regione-Lombardia-80H.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/frontiers_in_NP_logo_500px-1.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Fondazione_Alssandro_Volta_long_logo_500px-1.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/09/Plamen_v2.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>https://isinp.github.io/isinp-5/related-info-readings/</loc>
-		<lastmod>2026-12-22T08:22:09+00:00</lastmod>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2026/12/Regione-Lombardia-80H.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/frontiers_in_NP_logo_500px.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Fondazione_Alssandro_Volta_long_logo_500px.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/frontiers_x_logo_500px.png</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>https://isinp.github.io/isinp-5/contact-us/</loc>
-		<lastmod>2026-12-22T08:22:34+00:00</lastmod>
+		<loc>https://isinp.github.io/isinp-5/application-deadlines/</loc>
+		<lastmod>2026-12-23T02:54:56+00:00</lastmod>
 		<image:image>
 			<image:loc>https://isinp.github.io/isinp-5/wp-content/uploads/2024/10/Network_physiology_logo_350px-1.jpg</image:loc>
 		</image:image>
